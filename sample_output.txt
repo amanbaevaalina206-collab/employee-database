@@ -1,0 +1,30 @@
+
+--- All employees (get_all) ---
+Id: 1, Name: Aibek Toktogulov, Position: Backend Developer, Salary: 85,000.00, Hire date: 2023-02-15
+Id: 2, Name: Nurzhan Abdyraeva, Position: Project Manager, Salary: 95,000.00, Hire date: 2021-09-01
+Id: 3, Name: Bakyt Sultanov, Position: QA Engineer, Salary: 60,000.00, Hire date: 2024-04-10
+Id: 4, Name: Cholpon Mamatova, Position: UI/UX Designer, Salary: 70,000.00, Hire date: 2022-11-20
+
+1. insert(): new employee added with id = 5
+
+2. get_by_id(5):
+Id: 5, Name: Alina Amanbaeva, Position: Junior Python Developer, Salary: 50,000.00, Hire date: 2026-12-21
+
+--- 3. get_all() after insert ---
+Id: 1, Name: Aibek Toktogulov, Position: Backend Developer, Salary: 85,000.00, Hire date: 2023-02-15
+Id: 2, Name: Nurzhan Abdyraeva, Position: Project Manager, Salary: 95,000.00, Hire date: 2021-09-01
+Id: 3, Name: Bakyt Sultanov, Position: QA Engineer, Salary: 60,000.00, Hire date: 2024-04-10
+Id: 4, Name: Cholpon Mamatova, Position: UI/UX Designer, Salary: 70,000.00, Hire date: 2022-11-20
+Id: 5, Name: Alina Amanbaeva, Position: Junior Python Developer, Salary: 50,000.00, Hire date: 2026-12-21
+
+4. update(): 1 row updated
+Id: 5, Name: Alina Amanbaeva, Position: Python Developer, Salary: 65,000.00, Hire date: 2026-12-21
+
+5. delete(5): 1 row deleted
+get_by_id(5) after delete: None
+
+--- get_all() after delete ---
+Id: 1, Name: Aibek Toktogulov, Position: Backend Developer, Salary: 85,000.00, Hire date: 2023-02-15
+Id: 2, Name: Nurzhan Abdyraeva, Position: Project Manager, Salary: 95,000.00, Hire date: 2021-09-01
+Id: 3, Name: Bakyt Sultanov, Position: QA Engineer, Salary: 60,000.00, Hire date: 2024-04-10
+Id: 4, Name: Cholpon Mamatova, Position: UI/UX Designer, Salary: 70,000.00, Hire date: 2022-11-20
